@@ -186,8 +186,8 @@ def build_nb2() -> dict:
 5. **Defect-Density Prioritization & MCC Thresholding:** Ranks modules by `p_cal(x) / LOC^alpha` (`alpha = 1.0` default) and tunes `tau*` on inner OOF MCC."""),
         code_cell(SETUP_CELL),
         md_cell("## 1. Run Automated Zero-Leakage & Perturbation Integrity Tests (`pytest -v`)\nBefore training any model, prove live that all 6 unit tests (Shepperd cleaning, disjoint splits, effort-aware invariants, determinism, and adversarial test-row perturbation invariance at `1e-12`) pass."),
-        code_cell("""import subprocess
-out = subprocess.run(["pytest", "-v", "tests/test_integrity.py"], capture_output=True, text=True)
+        code_cell("""import subprocess, sys
+out = subprocess.run([sys.executable, "-m", "pytest", "-v", "tests/test_integrity.py"], capture_output=True, text=True)
 print(out.stdout)
 if out.returncode != 0:
     print(out.stderr)"""),
