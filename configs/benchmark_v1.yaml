@@ -1,0 +1,21 @@
+experiment_name: cedr_benchmark_v1
+version: v1_frozen
+seeds: [42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+within_project:
+  suite: nasa_promise
+  datasets: [jm1, kc1, kc2, mw1, pc1, pc3, pc4]
+  n_cv_folds: 5
+cross_release:
+  suite: promise_oop
+  projects: [ant, camel, jedit, lucene, poi, xalan, xerces]
+cross_project_lopo:
+  suite: promise_oop
+  projects: [ant, camel, jedit, lucene, poi, xalan, xerces]
+cedr:
+  inner_splits: 5
+  alpha_grid: [0.0, 0.25, 0.5, 0.75, 1.0, 1.25, 1.5]
+  effort_budget: 0.20
+  use_calibration: true
+  use_log_transform: true
+  tune_threshold: true
+output_dir: results/v1_frozen

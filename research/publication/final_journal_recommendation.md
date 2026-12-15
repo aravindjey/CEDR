@@ -1,0 +1,7 @@
+# Target Venue Recommendation & Comparison
+
+| Venue | Publisher | Scope Fit | Access Model & APC | Page / Format Policy | Recommendation |
+|---|---|---|---|---|---|
+| **IEEE Access** | IEEE | **Strongest fit:** Multidisciplinary open-access IEEE journal welcoming empirical ML audits, reproducible software engineering benchmarks, and practical calibration/ranking methods. | Gold Open Access (APC ~$1,995 USD; verify current IEEE Access fee schedule prior to submission) | `IEEEtran` two-column journal template; no strict page limit; fast 4–6 week review | **Primary Target** |
+| **Information and Software Technology (IST)** | Elsevier | **Strong fit:** Core empirical software engineering venue with deep history in SDP, effort-aware ranking, and cross-release validation (`chen2017`, `li2020`, `laradji2014`). | Hybrid (Subscription = $0 APC; optional Gold OA) | Standard double-column / single-column review PDF; ~12–16 pages | **Strong Secondary (Zero-APC option)** |
+| **IEEE Transactions on Reliability (TR)** / **IEEE Transactions on Software Engineering (TSE)** | IEEE | High-prestige IEEE Transactions venues (`shepperd2013`, `tantithamthavorn2018a`, `wang2013`). | Hybrid (Subscription = $0 APC; optional Gold OA) | `IEEEtran` two-column journal; TSE/TR typically expect broader multi-ecosystem or commit-level JIT validation beyond PROMISE | **Stretch Target** (if extended with JIT/AST benchmarks) |

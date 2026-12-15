@@ -1,0 +1,60 @@
+\begin{table}[!t]
+\centering
+\caption{Task-Level Paired Statistical Comparisons (CEDR vs. Baselines; Exact Two-Sided Wilcoxon, Holm-Bonferroni, and BH-FDR).}
+\label{tab:paired_stats}
+\scriptsize
+\begin{tabular}{lrrrrrrrr}
+\hline
+Regime & Metric & Baseline & Delta & Hedges\_gz & Wilcoxon\_p & Holm\_p & BH\_q & W/L \\
+\hline
+Within-Project (n=7) & POPT20 & CBS+ & +0.1772 & +2.63 & 0.0156 & 0.1719 & 0.0215 & 7/0 \\
+Within-Project (n=7) & POPT20 & ExactGBDT & +0.1935 & +1.80 & 0.0156 & 0.1719 & 0.0215 & 7/0 \\
+Within-Project (n=7) & POPT20 & ExactGBDT/LOC & +0.0022 & +0.08 & 0.8125 & 0.8125 & 0.8125 & 4/3 \\
+Within-Project (n=7) & POPT20 & HistGBDT & +0.1769 & +1.89 & 0.0156 & 0.1719 & 0.0215 & 7/0 \\
+Within-Project (n=7) & POPT20 & HistGBDT/LOC & +0.0185 & +0.63 & 0.1094 & 0.2188 & 0.1203 & 6/1 \\
+Within-Project (n=7) & POPT20 & Logistic Reg. & +0.2182 & +1.72 & 0.0312 & 0.1719 & 0.0382 & 6/1 \\
+Within-Project (n=7) & POPT20 & Random Forest & +0.1740 & +1.93 & 0.0156 & 0.1719 & 0.0215 & 7/0 \\
+Within-Project (n=7) & POPT20 & Unsup. 1/LOC & +0.2082 & +1.07 & 0.0156 & 0.1719 & 0.0215 & 7/0 \\
+Within-Project (n=7) & ROC\_AUC & CBS+ & +0.0054 & +0.66 & 0.1094 & 0.1719 & 0.1094 & 5/2 \\
+Within-Project (n=7) & ROC\_AUC & ExactGBDT & +0.0107 & +1.19 & 0.0156 & 0.1719 & 0.0215 & 7/0 \\
+Within-Project (n=7) & ROC\_AUC & ExactGBDT/LOC & +0.0107 & +1.19 & 0.0156 & 0.1719 & 0.0215 & 7/0 \\
+Within-Project (n=7) & ROC\_AUC & HistGBDT & +0.0208 & +1.02 & 0.0156 & 0.1719 & 0.0215 & 7/0 \\
+Within-Project (n=7) & ROC\_AUC & HistGBDT/LOC & +0.0208 & +1.02 & 0.0156 & 0.1719 & 0.0215 & 7/0 \\
+Within-Project (n=7) & ROC\_AUC & Logistic Reg. & +0.0141 & +0.77 & 0.0781 & 0.1719 & 0.0859 & 6/1 \\
+Within-Project (n=7) & ROC\_AUC & Random Forest & +0.0147 & +0.85 & 0.0312 & 0.1719 & 0.0382 & 6/1 \\
+Within-Project (n=7) & ROC\_AUC & Unsup. 1/LOC & +0.3176 & +3.48 & 0.0156 & 0.1719 & 0.0215 & 7/0 \\
+Cross-Release (n=20) & POPT20 & CBS+ & +0.1882 & +0.92 & 0.0005 & 0.0029 & 0.0009 & 15/5 \\
+Cross-Release (n=20) & POPT20 & ExactGBDT & +0.3791 & +1.52 & 1.91e-06 & 2.10e-05 & 1.05e-05 & 20/0 \\
+Cross-Release (n=20) & POPT20 & ExactGBDT/LOC & +0.0381 & +0.47 & 0.1054 & 0.3162 & 0.1288 & 11/9 \\
+Cross-Release (n=20) & POPT20 & HistGBDT & +0.3625 & +1.46 & 3.81e-06 & 3.43e-05 & 1.40e-05 & 19/1 \\
+Cross-Release (n=20) & POPT20 & HistGBDT/LOC & +0.0797 & +0.72 & 0.0014 & 0.0057 & 0.0020 & 16/4 \\
+Cross-Release (n=20) & POPT20 & Logistic Reg. & +0.4070 & +1.50 & 9.54e-06 & 7.63e-05 & 2.62e-05 & 19/1 \\
+Cross-Release (n=20) & POPT20 & Random Forest & +0.3726 & +1.50 & 1.91e-06 & 2.10e-05 & 1.05e-05 & 20/0 \\
+Cross-Release (n=20) & POPT20 & Unsup. 1/LOC & -0.0194 & -0.15 & 0.3488 & 0.6976 & 0.3488 & 7/13 \\
+Cross-Release (n=20) & ROC\_AUC & CBS+ & +0.0062 & +0.17 & 0.5217 & 0.5217 & 0.5217 & 12/8 \\
+Cross-Release (n=20) & ROC\_AUC & ExactGBDT & +0.0101 & +0.53 & 0.0136 & 0.0681 & 0.0187 & 16/4 \\
+Cross-Release (n=20) & ROC\_AUC & ExactGBDT/LOC & +0.0101 & +0.53 & 0.0136 & 0.0681 & 0.0187 & 16/4 \\
+Cross-Release (n=20) & ROC\_AUC & HistGBDT & +0.0140 & +0.97 & 0.0004 & 0.0032 & 0.0009 & 18/2 \\
+Cross-Release (n=20) & ROC\_AUC & HistGBDT/LOC & +0.0140 & +0.97 & 0.0004 & 0.0032 & 0.0009 & 18/2 \\
+Cross-Release (n=20) & ROC\_AUC & Logistic Reg. & +0.0325 & +0.74 & 0.0023 & 0.0140 & 0.0043 & 16/4 \\
+Cross-Release (n=20) & ROC\_AUC & Random Forest & +0.0108 & +0.51 & 0.0215 & 0.0681 & 0.0263 & 15/5 \\
+Cross-Release (n=20) & ROC\_AUC & Unsup. 1/LOC & +0.2049 & +1.51 & 9.54e-06 & 0.0001 & 5.25e-05 & 19/1 \\
+LOPO (n=7) & POPT20 & CBS+ & +0.3232 & +1.17 & 0.0156 & 0.1719 & 0.0737 & 7/0 \\
+LOPO (n=7) & POPT20 & ExactGBDT & +0.4507 & +1.08 & 0.0469 & 0.4219 & 0.0737 & 6/1 \\
+LOPO (n=7) & POPT20 & ExactGBDT/LOC & -0.0117 & -0.60 & 0.1094 & 0.4375 & 0.1203 & 1/6 \\
+LOPO (n=7) & POPT20 & HistGBDT & +0.4338 & +0.99 & 0.0469 & 0.4219 & 0.0737 & 6/1 \\
+LOPO (n=7) & POPT20 & HistGBDT/LOC & -0.0032 & -0.14 & 0.3750 & 0.4375 & 0.3750 & 2/5 \\
+LOPO (n=7) & POPT20 & Logistic Reg. & +0.4730 & +1.14 & 0.0469 & 0.4219 & 0.0737 & 6/1 \\
+LOPO (n=7) & POPT20 & Random Forest & +0.4167 & +0.92 & 0.0469 & 0.4219 & 0.0737 & 6/1 \\
+LOPO (n=7) & POPT20 & Unsup. 1/LOC & -0.0294 & -0.61 & 0.1094 & 0.4375 & 0.1203 & 2/5 \\
+LOPO (n=7) & ROC\_AUC & CBS+ & -0.0026 & -0.04 & 0.2969 & 1.0000 & 0.3266 & 6/1 \\
+LOPO (n=7) & ROC\_AUC & ExactGBDT & +0.0187 & +0.45 & 0.2188 & 1.0000 & 0.3008 & 5/2 \\
+LOPO (n=7) & ROC\_AUC & ExactGBDT/LOC & +0.0187 & +0.45 & 0.2188 & 1.0000 & 0.3008 & 5/2 \\
+LOPO (n=7) & ROC\_AUC & HistGBDT & +0.0337 & +0.74 & 0.0156 & 0.1719 & 0.0344 & 7/0 \\
+LOPO (n=7) & ROC\_AUC & HistGBDT/LOC & +0.0337 & +0.74 & 0.0156 & 0.1719 & 0.0344 & 7/0 \\
+LOPO (n=7) & ROC\_AUC & Logistic Reg. & +0.0266 & +0.65 & 0.1094 & 0.6562 & 0.2005 & 5/2 \\
+LOPO (n=7) & ROC\_AUC & Random Forest & +0.0471 & +1.42 & 0.0156 & 0.1719 & 0.0344 & 7/0 \\
+LOPO (n=7) & ROC\_AUC & Unsup. 1/LOC & +0.2220 & +1.86 & 0.0156 & 0.1719 & 0.0344 & 7/0 \\
+\hline
+\end{tabular}
+\end{table}
